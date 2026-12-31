@@ -1,0 +1,10 @@
+[
+{"id":"anthropic","company":"Anthropic","title":"Responsible Scaling Policy v3.4","date":"2026-07-08","url":"https://cdn.sanity.io/files/4zrzovbb/website/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf"},
+{"id":"openai","company":"OpenAI","title":"Preparedness Framework v2","date":"2025-04-15","url":"https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf"},
+{"id":"gdm","company":"Google DeepMind","title":"Frontier Safety Framework v3.1","date":"2026-04-17","url":"https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/strengthening-our-frontier-safety-framework/frontier-safety-framework_3-1.pdf"},
+{"id":"meta","company":"Meta","title":"Superintelligence Scaling Framework v2.1","date":"2026-10-02","url":"https://research.meta.ai/static/meta-superintelligence-scaling-framework"},
+{"id":"microsoft","company":"Microsoft","title":"Frontier Governance Framework","date":"2026-02","url":"https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Frontier-Governance-Framework-Feb-2026.pdf"},
+{"id":"amazon","company":"Amazon","title":"Frontier Model Safety Framework","date":"2026-09-17","url":"https://cdn.amazon.science/a0/4f/bca5cb32495280835d9370a466b7/amazon-fmsf-9-2026.pdf"},
+{"id":"xai","company":"xAI","title":"Frontier Artificial Intelligence Framework","date":"2026-06-30","url":"https://media.x.ai/v1/website/xai-frontier-artificial-intelligence-framework-30-june-2026-f1f0c916.pdf"},
+{"id":"naver","company":"NAVER","title":"AI Safety Framework v2.0","date":"2026-07-07","url":"https://static-homepage.pstatic.net/cdn-static/naver/download/NAVER_AI.Safety.Framework.2.0.pdf"}
+]

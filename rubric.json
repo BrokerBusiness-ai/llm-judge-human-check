@@ -1,0 +1,27 @@
+{
+ "version": "1.0",
+ "scale": {
+  "0": {"en": "Absent. The excerpt does not address the question.", "pl": "Brak. Fragment nie odpowiada na pytanie."},
+  "1": {"en": "General. The excerpt addresses the question, but an outsider could not check whether the commitment was met.", "pl": "Ogólnie. Fragment odpowiada na pytanie, ale osoba z zewnątrz nie sprawdzi, czy zobowiązanie spełniono."},
+  "2": {"en": "Checkable. The excerpt gives a concrete criterion, number, named method, named role or defined step, so an outsider with access to the evidence could check it.", "pl": "Sprawdzalnie. Fragment podaje konkretne kryterium, liczbę, nazwaną metodę, rolę lub krok, więc osoba z dostępem do dowodów może to sprawdzić."},
+  "N": {"en": "Cannot judge. The excerpt is broken or unreadable. Not for hard cases.", "pl": "Nie da się ocenić. Fragment jest uszkodzony lub nieczytelny. Nie używaj przy trudnych przypadkach."}
+ },
+ "rules": [
+  {"en": "Score only what the excerpt says, not what you know about the company or the rest of the document.", "pl": "Oceniaj tylko to, co jest we fragmencie, a nie to, co wiesz o firmie lub reszcie dokumentu."},
+  {"en": "Score how checkable the commitment is, not whether it is good policy.", "pl": "Oceniaj sprawdzalność zobowiązania, a nie to, czy jest słuszne."},
+  {"en": "Words such as may, could, aim to or where appropriate lower a score of 2 to 1 when they make the commitment optional.", "pl": "Słowa typu may, could, aim to, where appropriate obniżają 2 do 1, gdy czynią zobowiązanie dowolnym."},
+  {"en": "One checkable element that answers the question is enough for 2.", "pl": "Jeden sprawdzalny element odpowiadający na pytanie wystarcza na 2."}
+ ],
+ "indicators": {
+  "T": {"name": "Risk threshold", "measure": "4.1", "q_en": "Does the excerpt define a capability or risk threshold (tier)?", "q_pl": "Czy fragment określa próg zdolności lub ryzyka (poziom)?",
+   "ex": [["We take severe risks seriously and will act responsibly as capabilities grow.", "0", "żaden próg nie jest określony"], ["A model is high risk if it gives meaningful help to a malicious actor.", "1", "próg jest, ale nie wiadomo, co znaczy 'meaningful'"], ["A model is high risk if novices using it complete at least 40% of the steps in our test protocol.", "2", "podane jest mierzalne kryterium"]]},
+  "E": {"name": "Evaluation method", "measure": "3.2 and Appendix 3", "q_en": "Does the excerpt say how the model is tested for a risk?", "q_pl": "Czy fragment mówi, jak model jest testowany pod kątem ryzyka?",
+   "ex": [["Our goal is to bring the benefits of AI to everyone.", "0", "nic o testowaniu"], ["We run appropriate evaluations before release.", "1", "testy są, metoda nieznana"], ["Before release we run red-teaming with fine-tuned versions of the model that have refusals removed.", "2", "nazwana metoda i wersja modelu"]]},
+  "D": {"name": "Decision rule", "measure": "4.2", "q_en": "Does the excerpt say what the company must do when a threshold is reached or a risk is not acceptable?", "q_pl": "Czy fragment mówi, co firma musi zrobić po osiągnięciu progu lub przy nieakceptowalnym ryzyku?",
+   "ex": [["Thresholds are reviewed every year.", "0", "mowa o przeglądzie, nie o skutku przekroczenia"], ["If risks are too high, we will take suitable measures.", "1", "reakcja jest, ale nieokreślona"], ["If the threshold is reached, the model is not deployed until the safeguards report is approved.", "2", "określony skutek i warunek"]]},
+  "S": {"name": "Security", "measure": "6.1 and 6.2", "q_en": "Does the excerpt say how model weights or systems are protected, or against whom?", "q_pl": "Czy fragment mówi, jak chronione są wagi modelu lub systemy albo przed kim?",
+   "ex": [["We evaluate models for cyber capabilities.", "0", "to zdolności modelu, nie ochrona firmy"], ["We use strong security to protect our models.", "1", "ochrona bez konkretu"], ["Access to weights needs approval by two people and is logged.", "2", "konkretny środek"]]},
+  "A": {"name": "Accountability and external check", "measure": "3.5 and 8.1", "q_en": "Does the excerpt say who is responsible for a decision, or who outside the company checks it?", "q_pl": "Czy fragment mówi, kto odpowiada za decyzję albo kto z zewnątrz ją sprawdza?",
+   "ex": [["The model is tested in several languages.", "0", "nikt nie jest wskazany"], ["We may consult external experts.", "1", "dowolne i bez wskazania kogo"], ["The Chief Risk Officer signs the release decision and sends it to the board.", "2", "nazwana rola i krok"]]}
+ }
+}

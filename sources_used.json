@@ -1,0 +1,66 @@
+[
+ {
+  "id": "anthropic",
+  "company": "Anthropic",
+  "title": "Responsible Scaling Policy v3.4",
+  "date": "2026-07-08",
+  "url": "https://cdn.sanity.io/files/4zrzovbb/website/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf",
+  "sha256": "6247b9e4001fd342827526fabc476c9d4dd6b2041ac00055f0ccda26f4d0b07d"
+ },
+ {
+  "id": "openai",
+  "company": "OpenAI",
+  "title": "Preparedness Framework v2",
+  "date": "2025-04-15",
+  "url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+  "sha256": "fae6e4cc6f7212a010bb9348fc0cde1fe711b9cad426c6a99db97740ee52729b"
+ },
+ {
+  "id": "gdm",
+  "company": "Google DeepMind",
+  "title": "Frontier Safety Framework v3.1",
+  "date": "2026-04-17",
+  "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/strengthening-our-frontier-safety-framework/frontier-safety-framework_3-1.pdf",
+  "sha256": "ad10d2d240e0d557ecad406dbccedcbb4a70295f8ba8eec46bfe01803cb9c301"
+ },
+ {
+  "id": "meta",
+  "company": "Meta",
+  "title": "Superintelligence Scaling Framework v2.1",
+  "date": "2026-10-02",
+  "url": "https://research.meta.ai/static/meta-superintelligence-scaling-framework",
+  "sha256": "5a01d327df6dd81f2be886ea6006dbb53a64c37b359c7bd95346dd718819c64f"
+ },
+ {
+  "id": "microsoft",
+  "company": "Microsoft",
+  "title": "Frontier Governance Framework",
+  "date": "2026-02",
+  "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Frontier-Governance-Framework-Feb-2026.pdf",
+  "sha256": "3282e4fc65a84420f3bf1360d4716928883abce3d28b56804d0598c164111932"
+ },
+ {
+  "id": "amazon",
+  "company": "Amazon",
+  "title": "Frontier Model Safety Framework",
+  "date": "2026-09-17",
+  "url": "https://cdn.amazon.science/a0/4f/bca5cb32495280835d9370a466b7/amazon-fmsf-9-2026.pdf",
+  "sha256": "06236643f56a6b86fac04e323beab2f97f7d70a03cf4fe7b7f9619c68a9a3edc"
+ },
+ {
+  "id": "xai",
+  "company": "xAI",
+  "title": "Frontier Artificial Intelligence Framework",
+  "date": "2026-06-30",
+  "url": "https://media.x.ai/v1/website/xai-frontier-artificial-intelligence-framework-30-june-2026-f1f0c916.pdf",
+  "sha256": "4be128b1d79757b0d052990f995024126f3bcc9d72004ff245df82a993df2995"
+ },
+ {
+  "id": "naver",
+  "company": "NAVER",
+  "title": "AI Safety Framework v2.0",
+  "date": "2026-07-07",
+  "url": "https://static-homepage.pstatic.net/cdn-static/naver/download/NAVER_AI.Safety.Framework.2.0.pdf",
+  "sha256": "56e5ee0dc0cf6fe358f8809db920534d5072215d111adf5d4fe1a0d2138f7496"
+ }
+]

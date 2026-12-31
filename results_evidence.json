@@ -1,0 +1,41 @@
+{
+ "n_complete": 60,
+ "errors": 0,
+ "score_counts_median": {
+  "1": 22,
+  "2": 22,
+  "0": 16
+ },
+ "identical_across_runs": 0.8,
+ "quotes_found_in_text": 1.0,
+ "human_vs_evidence_judge": {
+  "Marek Porycki": {
+   "n": 60,
+   "abstained": 0,
+   "exact": 0.55,
+   "kappa_w": 0.5995145631067961,
+   "ci95": [
+    0.4230527638190954,
+    0.7405685862030619
+   ],
+   "mean_difference_second_minus_first": 0.05,
+   "matrix_rows_first": [
+    [
+     10,
+     10,
+     1
+    ],
+    [
+     5,
+     6,
+     4
+    ],
+    [
+     1,
+     6,
+     17
+    ]
+   ]
+  }
+ }
+}
